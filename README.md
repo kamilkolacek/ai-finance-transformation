@@ -8,7 +8,7 @@ The approach starts with controllership work that is high-volume and rules-based
 
 | Folder | Contents |
 | --- | --- |
-| [`01-strategy`](01-strategy) | [Transformation plan](01-strategy/transformation-plan.md), [audit committee briefing](01-strategy/audit-committee-briefing.md), [business case model](01-strategy/business-case-model.xlsx), [CFO steering committee deck](01-strategy/cfo-steering-committee-deck.pptx) |
+| [`01-strategy`](01-strategy) | [Transformation plan](01-strategy/transformation-plan.md), [30-day diagnostic workplan](01-strategy/30-day-diagnostic-workplan.md), [audit committee briefing](01-strategy/audit-committee-briefing.md), [business case model](01-strategy/business-case-model.xlsx), [CFO steering committee deck](01-strategy/cfo-steering-committee-deck.pptx) |
 | [`02-governance`](02-governance) | [Governance charter](02-governance/governance-charter.md), [AI acceptable use policy](02-governance/ai-usage-policy.md), [AI inventory register](02-governance/ai-inventory-register.xlsx) |
 | [`03-controls`](03-controls) | [ICFR scope assessment](03-controls/icfr-scope-assessment.md), [AI risk and control matrix](03-controls/ai-risk-control-matrix.xlsx), [vendor due diligence](03-controls/vendor-ai-due-diligence.md), [incident response runbook](03-controls/ai-incident-response-runbook.md) |
 | [`04-delivery`](04-delivery) | [Use-case playbook](04-delivery/use-case-playbook.md), [intake form](04-delivery/use-case-intake-form.md), [evaluation and test plan](04-delivery/evaluation-and-test-plan.md), [gate checklist](04-delivery/gate-checklist.md), [shadow-run workbook](04-delivery/shadow-run-workbook.xlsx) |
