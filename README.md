@@ -8,7 +8,7 @@ The approach starts with controllership work that is high-volume and rules-based
 
 | Folder | Contents |
 | --- | --- |
-| [`01-strategy`](01-strategy) | [Transformation plan](01-strategy/transformation-plan.md), [audit committee briefing](01-strategy/audit-committee-briefing.md), [business case model](01-strategy/business-case-model.xlsx) |
+| [`01-strategy`](01-strategy) | [Transformation plan](01-strategy/transformation-plan.md), [audit committee briefing](01-strategy/audit-committee-briefing.md), [business case model](01-strategy/business-case-model.xlsx), [CFO steering committee deck](01-strategy/cfo-steering-committee-deck.pptx) |
 | [`02-governance`](02-governance) | [Governance charter](02-governance/governance-charter.md), [AI acceptable use policy](02-governance/ai-usage-policy.md), [AI inventory register](02-governance/ai-inventory-register.xlsx) |
 | [`03-controls`](03-controls) | [ICFR scope assessment](03-controls/icfr-scope-assessment.md), [AI risk and control matrix](03-controls/ai-risk-control-matrix.xlsx), [vendor due diligence](03-controls/vendor-ai-due-diligence.md), [incident response runbook](03-controls/ai-incident-response-runbook.md) |
 | [`04-delivery`](04-delivery) | [Use-case playbook](04-delivery/use-case-playbook.md), [intake form](04-delivery/use-case-intake-form.md), [evaluation and test plan](04-delivery/evaluation-and-test-plan.md), [gate checklist](04-delivery/gate-checklist.md), [shadow-run workbook](04-delivery/shadow-run-workbook.xlsx) |
@@ -16,7 +16,7 @@ The approach starts with controllership work that is high-volume and rules-based
 | [`06-agents`](06-agents) | Agent code, prompts, skills and evaluation sets (coming) |
 | [`07-enablement`](07-enablement) | [Training curriculum](07-enablement/training-curriculum.md), [champion guide](07-enablement/champion-guide.md), [change and communications plan](07-enablement/change-and-communications-plan.md) |
 
-Every document is in Markdown with a formatted Word version beside it. Excel workbooks use working formulas: blue cells are inputs.
+Every document is in Markdown with a formatted Word version beside it. Excel workbooks use working formulas: blue cells are inputs. The steering committee deck is a PowerPoint file.
 
 ## Playbook vs. runbook
 
@@ -34,6 +34,7 @@ Markdown is the source of truth for documents. To regenerate the Word files next
 ```bash
 ./scripts/build.sh --inplace     # or without --inplace to write Word and PDF to dist/
 python3 scripts/build_workbooks.py
+node scripts/build_deck.js        # needs pptxgenjs, react, react-dom, react-icons, sharp
 ```
 
 Requires [pandoc](https://pandoc.org/installing.html), `python-docx` and `openpyxl`. The governance charter's Word file is hand-built and is not regenerated.
