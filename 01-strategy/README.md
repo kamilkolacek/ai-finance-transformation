@@ -1,5 +1,9 @@
 # 01 · Strategy
 
-- [Transformation plan](transformation-plan.md): the 12-month plan, from a 30-day diagnostic through four gated phases.
+| Document | Format | What it is |
+| --- | --- | --- |
+| [Transformation plan](transformation-plan.md) | Markdown, [Word](transformation-plan.docx) | The 12-month plan, from a 30-day diagnostic through four gated phases |
+| [Audit committee briefing](audit-committee-briefing.md) | Markdown, [Word](audit-committee-briefing.docx) | Quarterly briefing: AI inventory, how controls work, results, proposed oversight |
+| [Business case model](business-case-model.xlsx) | Excel | Three-year model: hours released, value, program costs, ROI and payback, with editable assumptions |
 
-Planned: business case model, CFO steering committee deck, audit committee briefing.
+Planned: CFO steering committee deck.
